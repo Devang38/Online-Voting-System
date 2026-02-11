@@ -14,8 +14,8 @@ app.use(bodyParser.json());
 const db = mysql.createConnection({
     host: 'localhost',
     user: 'root',
-    password: '#ylogopolr#018cboae',
-    database: 'votingsystem'
+    password: 'root',
+    database: 'onlinevoting'
 });
 
 db.connect((err) => {
